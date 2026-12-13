@@ -1,0 +1,92 @@
+/* Первый экран: карусель красок (механика карточки superbike-showroom) */
+.hero{position:relative;width:100%;height:100vh;height:100svh;min-height:420px;overflow:hidden;isolation:isolate;background:#0A3A78;color:#fff;--u:1px;touch-action:pan-y}
+.hero .dots{position:absolute;left:0;top:0;width:100%;z-index:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,255,255,.29) 0,rgba(255,255,255,.29) 1.15px,transparent 1.75px);-webkit-mask-image:linear-gradient(to bottom,#000 25%,transparent);mask-image:linear-gradient(to bottom,#000 25%,transparent)}
+.hero h1.word{position:absolute;z-index:1;margin:0;pointer-events:none;user-select:none;-webkit-user-select:none;line-height:1;font-weight:450;letter-spacing:0}
+.hero h1.word svg{width:100%;height:100%;overflow:visible}
+.hero h1.word text{font-family:var(--font);font-weight:450;fill:#fff}
+.hero .stage{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero .bike{position:absolute;left:0;top:0;will-change:transform,filter;transform-origin:50% 50%}
+.hero .bike img{width:100%;height:100%;display:block;-webkit-user-drag:none;user-select:none}
+.hero .bike .shd{position:absolute;left:3%;right:3%;bottom:-3.2%;height:7.5%;background:radial-gradient(50% 50% at 50% 50%,rgba(10,7,10,.5),rgba(10,7,10,.28) 45%,rgba(10,7,10,0) 100%);z-index:-1}
+.hero .drag{position:absolute;inset:0;z-index:3;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.hero .drag.grabbing{cursor:grabbing}
+.hero header{position:absolute;left:0;right:0;top:0;z-index:4;height:calc(72*var(--u));pointer-events:none}
+.hero header>*{pointer-events:auto}
+.hero .menu-btn{position:absolute;left:calc(31.5*var(--u));top:calc(15.5*var(--u));background:#fff;color:var(--ink)}
+.hero .logo{color:#fff;margin-left:calc(-1.5*var(--u));top:calc(35.8*var(--u));font-weight:400}
+.hero .contact{position:absolute;right:calc(40*var(--u));top:calc(17*var(--u));width:max(92px,calc(127*var(--u)));height:max(28px,calc(39*var(--u)));min-height:0;padding:0;font-size:max(11px,calc(12.6*var(--u)));letter-spacing:.024em;background:#fff;color:var(--ink);box-shadow:none}
+.hero .arrow{position:absolute;z-index:5;width:var(--d,36px);height:var(--d,36px);border-radius:50%;background:var(--yellow);color:var(--yellow-ink);display:grid;place-items:center;transform:translate(-50%,-50%)}
+.hero .arrow::before{content:"";position:absolute;inset:-6px}
+.hero .arrow svg{width:40%;height:auto}
+.hero .panel{position:absolute;z-index:4;left:50%;transform:translateX(-50%);background:rgba(246,246,246,.94);color:var(--ink);bottom:calc(29*var(--u));width:min(100% - 48px,max(calc(1313*var(--u)),880px));padding:calc(16*var(--u)) calc(29*var(--u)) calc(13.5*var(--u)) calc(32*var(--u));border-radius:max(12px,calc(17*var(--u)))}
+.hero .panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:max(24px,calc(30*var(--u)))}
+.hero .panel h2{font-size:max(13px,calc(18*var(--u)));font-weight:435;letter-spacing:-.013em;line-height:1}
+.hero .panel .pill{min-height:0;height:max(24px,calc(30*var(--u)));width:max(100px,calc(135*var(--u)));padding:0;font-size:max(11px,calc(12.5*var(--u)));font-weight:530;letter-spacing:.006em;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(20,20,30,.07)}
+.hero .specs{list-style:none;display:grid;margin-top:calc(20*var(--u));grid-template-columns:repeat(6,minmax(max-content,1fr))}
+.hero .specs li{position:relative;display:grid;grid-template-columns:auto max-content;align-items:center;column-gap:calc(15*var(--u));padding:calc(2*var(--u)) calc(6*var(--u)) calc(2*var(--u)) calc(47*var(--u))}
+.hero .specs li+li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:rgba(29,34,43,.11)}
+.hero .specs li:first-child{padding-left:calc(3*var(--u))}
+.hero .specs svg{width:max(15px,calc(18*var(--u)));fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.hero .specs dl{line-height:1.2}
+.hero .specs dt{color:#4b4f57;font-size:max(11px,calc(12.9*var(--u)));letter-spacing:-.02em;font-weight:400;white-space:nowrap}
+.hero .specs dd{font-size:max(11.5px,calc(14.5*var(--u)));font-weight:560;letter-spacing:.008em;white-space:nowrap;margin-top:calc(7.5*var(--u))}
+/* короткий */
+.hero.t-short header{height:56px}.hero.t-short .logo,.hero.t-tall .logo{top:28px}
+.hero.t-short .menu-btn{left:10px;top:6px;width:44px;height:44px}
+.hero.t-short .logo{top:28px;font-size:16px}
+.hero.t-short .contact{right:10px;top:6px;width:98px;height:44px;font-size:11.5px}
+.hero.t-short .panel{bottom:8px;width:min(100% - 20px,960px);padding:6px 10px 7px;border-radius:12px}
+.hero.t-short .panel-head{min-height:26px}.hero.t-short .panel h2{font-size:13px}
+.hero.t-short .panel .pill{width:100px;height:24px;font-size:11px}
+.hero.t-short .specs{margin-top:4px;grid-template-columns:repeat(6,minmax(max-content,1fr))}
+.hero.t-short .specs li{padding:1px 4px 1px 9px;column-gap:6px}.hero.t-short .specs li:first-child{padding-left:2px}
+.hero.t-short .specs svg{width:15px}.hero.t-short .specs dt{font-size:11px}.hero.t-short .specs dd{font-size:11.5px;margin-top:1px}
+.hero.t-short.cols-3 .specs{grid-template-columns:repeat(3,minmax(max-content,1fr));row-gap:3px}
+/* высокий (телефон, планшет вертикально) */
+.hero.t-tall header{height:56px}
+.hero.t-tall .menu-btn{left:10px;top:6px;width:44px;height:44px}
+.hero.t-tall .logo{top:28px;font-size:17px}
+.hero.t-tall .contact{right:10px;top:6px;width:98px;height:44px;font-size:11.5px}
+.hero.t-tall .panel{bottom:max(10px,env(safe-area-inset-bottom));width:calc(100% - 20px);max-width:780px;padding:10px 12px 11px;border-radius:14px}
+.hero.t-tall .panel-head{min-height:30px}.hero.t-tall .panel h2{font-size:15px}
+.hero.t-tall .panel .pill{width:108px;height:28px;font-size:11.5px}
+.hero.t-tall .specs{margin-top:7px;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:7px}
+.hero.t-tall .specs li{padding:1px 2px 1px 12px;column-gap:8px}
+.hero.t-tall .specs li:nth-child(odd)::before{display:none}
+.hero.t-tall .specs li:nth-child(odd){padding-left:2px}
+.hero.t-tall .specs svg{width:16px}.hero.t-tall .specs dt{font-size:11.5px}.hero.t-tall .specs dd{font-size:13px;margin-top:2px}
+.hero.t-tall.cols-3 .specs{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}
+.hero.t-tall.cols-3 .specs li:nth-child(odd){padding-left:12px}
+.hero.t-tall.cols-3 .specs li:nth-child(odd)::before{display:block}
+.hero.t-tall.cols-3 .specs li:nth-child(3n+1){padding-left:2px}
+.hero.t-tall.cols-3 .specs li:nth-child(3n+1)::before{display:none}
+.hero.t-tall.narrow .contact{width:90px;font-size:12px}.hero.t-tall.narrow .logo{font-size:14px;letter-spacing:.01em}
+.hero.t-tall.roomy .panel{padding:16px 15px 18px}.hero.t-tall.roomy .specs{margin-top:14px;row-gap:16px}
+.hero.t-tall.roomy .panel h2{font-size:17px}.hero.t-tall.roomy .panel .pill{width:116px;height:32px;font-size:12px}
+.hero.t-tall.roomy .specs dt{font-size:12.5px}.hero.t-tall.roomy .specs dd{font-size:14.5px;margin-top:3px}
+.hero.t-tall.tablet header{height:72px}
+.hero.t-tall.tablet .menu-btn{left:24px;top:20px;width:46px;height:46px}
+.hero.t-tall.tablet .logo{top:43px;font-size:25px}
+.hero.t-tall.tablet .contact{right:24px;top:21px;width:134px;height:44px;font-size:14.5px}
+.hero.t-tall.tablet .panel{bottom:24px;width:calc(100% - 40px);max-width:960px;padding:24px 26px 28px;border-radius:22px}
+.hero.t-tall.tablet .panel-head{min-height:42px}.hero.t-tall.tablet .panel h2{font-size:23px}
+.hero.t-tall.tablet .panel .pill{width:146px;height:42px;font-size:14.5px}
+.hero.t-tall.tablet .specs{margin-top:24px}
+.hero.t-tall.tablet .specs svg{width:22px}.hero.t-tall.tablet .specs dt{font-size:15px}.hero.t-tall.tablet .specs dd{font-size:18px;margin-top:5px}
+/* вход */
+.js .hero.pending .rv{opacity:0}
+.hero .paint-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(prefers-reduced-motion:reduce){.hero .bike{will-change:auto}}
+.hero.t-tall .specs li,.hero.t-short .specs li{grid-template-columns:max-content minmax(0,1fr)}
+.hero .specs dl{text-align:left}
+.hero.t-tall .panel .pill,.hero.t-short .panel .pill{height:44px}.hero.t-tall .panel-head,.hero.t-short .panel-head{min-height:44px}
+.hero .panel .pill{min-height:44px}
+.hero.t-short .contact,.hero.t-tall .contact{font-size:12px}
+.hero.t-short .panel .pill,.hero.t-tall .panel .pill{font-size:12px}
+.hero.t-short .specs dt,.hero.t-tall .specs dt{font-size:12px}
+.hero.t-tall.narrow .logo{font-size:16px}
+.hero .logo sup{font-size:max(.72em,12px)}
+@media(max-height:430px){.hero .specs li:nth-child(n+4){display:none}}
+@media(max-height:430px){.hero .specs{display:none}}
+@media(max-height:430px){.hero .panel{padding:6px 12px}.hero .panel-head{min-height:44px}}
+@media(max-height:430px){.hero .panel{bottom:6px}.hero .panel .pill{height:40px}}

@@ -1,0 +1,33 @@
+# Valdera Motorcycles
+
+> Demo project: Valdera, a fictional small-batch motorcycle maker. Three models in four paints, a live configurator, model comparison and test ride booking.
+
+## About
+
+Fictional motorcycle maker built as a portfolio demo. Not a real business.
+
+## Services and prices
+
+- Corsa R: 998 cc superbike, 201 hp. — from 21,900 USD
+- Strada S: 799 cc roadster, 115 hp. — from 11,400 USD
+- Volta E: Electric roadster, 134 hp, 14.4 kWh. — from 17,900 USD
+- Test ride: Free 30-minute test ride at Austin, Portland or Brooklyn. — 0 USD
+
+## Contact
+
+- Email: hello@valdera.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/valdera/): Valdera Motorcycles: Corsa R, Strada S and Volta E
+- [About Valdera | Motorcycles built in small batches](https://souwerop-lab.github.io/valdera/about.html)
+- [Compare models | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/compare.html)
+- [Configure your Valdera | Color, trim and accessories](https://souwerop-lab.github.io/valdera/configure.html)
+- [Corsa R Superbike | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/corsa-r.html)
+- [Models | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/models.html)
+- [Privacy policy | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/privacy.html)
+- [Showrooms | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/showrooms.html)
+- [Strada S Roadster | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/strada-s.html)
+- [Test ride terms | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/terms.html)
+- [Book a test ride | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/test-ride.html)
+- [Volta E Electric | Valdera Motorcycles](https://souwerop-lab.github.io/valdera/volta-e.html)

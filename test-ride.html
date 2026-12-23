@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book a test ride | Valdera Motorcycles</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/valdera/test-ride.html">
+<meta name="description" content="Book a free 30-minute test ride at Valdera Austin, Portland or Brooklyn. Pick a model, showroom, day and time.">
+<!--seo--><!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/albert-sans/AlbertSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/css/base.css?v=mxzv49k4">
+<link rel="stylesheet" href="assets/css/pages.css?v=mxzv49k4">
+<link rel="stylesheet" href="assets/css/forms.css?v=mxzv49k4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="nav-in"><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 12 10" width="12" height="10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M0 1.2h12M0 5h12M0 8.8h12"/></svg></button><a class="logo" href="index.html">Valdera<sup>®</sup></a><a class="pill pill-y" href="test-ride.html">Test ride</a></div></header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="menu-top"><a class="logo" style="position:static;transform:none;color:#fff" href="index.html">Valdera<sup>®</sup></a><button class="menu-close" type="button" aria-label="Close menu"><svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l10 10M11 1 1 11"/></svg></button></div>
+  <ul><li><a href="models.html">Models <small>Superbike, roadster, electric</small></a></li><li><a href="configure.html">Configure <small>Color, trim, extras</small></a></li><li><a href="compare.html">Compare <small>Side by side</small></a></li><li><a href="test-ride.html" aria-current="page">Test ride <small>Book 30 minutes</small></a></li><li><a href="showrooms.html">Showrooms <small>Austin, Portland, Brooklyn</small></a></li><li><a href="about.html">About <small>Who builds it</small></a></li></ul>
+  <div class="menu-foot"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>Demo project. The company is fictional.</span></div>
+</div>
+<main id="main"><section class="mh ih" style="--pc:#323C46"><div class="wrap mh-in"><div class="mh-txt"><nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true"> / </span><span aria-current="page">Test ride</span></nav><h1>Book a test ride</h1><p class="lede">Thirty minutes on the road with a helmet and jacket on loan. Free, no obligation.</p><p class="fine">A showroom adviser confirms by email within one working day. You can cancel or move the ride up to 24 hours before. Bring photo ID. Riders must be 21 or older, and your deductible if you drop the bike is up to $500 (see the <a href="terms.html">test ride terms</a>).</p></div><div class="mh-img"><img src="assets/bikes/strada-graphite.webp" srcset="assets/bikes/strada-graphite-800.webp 800w, assets/bikes/strada-graphite.webp 1400w" sizes="(max-width: 700px) 92vw, 700px" width="1400" height="886" alt="" fetchpriority="high"></div></div></section>
+<section class="wrap tr" data-tr><ol class="steps" aria-label="Progress"><li data-s="1">Model</li><li data-s="2">Showroom</li><li data-s="3">Date and time</li><li data-s="4">Your details</li></ol>
+<form class="trf" novalidate data-form>
+<fieldset data-step="1"><legend>Which bike?</legend><div class="opts3" role="radiogroup"><label class="opt"><input type="radio" name="model" value="corsa-r" checked><span><strong>Corsa R</strong><em>Superbike</em></span></label><label class="opt"><input type="radio" name="model" value="strada-s"><span><strong>Strada S</strong><em>Roadster</em></span></label><label class="opt"><input type="radio" name="model" value="volta-e"><span><strong>Volta E</strong><em>Electric</em></span></label></div><p class="build-note" data-build hidden></p></fieldset>
+<fieldset data-step="2"><legend>Which showroom?</legend><div class="opts3" role="radiogroup"><label class="opt"><input type="radio" name="showroom" value="austin" checked><span><strong>Austin</strong><em>1200 Foundry Row</em></span></label><label class="opt"><input type="radio" name="showroom" value="portland"><span><strong>Portland</strong><em>88 Alder Yard</em></span></label><label class="opt"><input type="radio" name="showroom" value="brooklyn"><span><strong>Brooklyn</strong><em>340 Kent Works</em></span></label></div><p class="stock" data-stock></p></fieldset>
+<fieldset data-step="3"><legend>Pick a day and time</legend><div class="days" data-days role="radiogroup" aria-label="Day"></div><div class="slots" data-slots role="radiogroup" aria-label="Time"></div><p class="err" data-err="slot" role="alert" hidden></p></fieldset>
+<fieldset data-step="4"><legend>Who is riding?</legend><div class="fields"><label>Full name<input name="name" autocomplete="name" required><span class="err" data-err="name" role="alert" hidden></span></label><label>Email<input name="email" type="email" autocomplete="email" inputmode="email" required><span class="err" data-err="email" role="alert" hidden></span></label><label>Mobile phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 555-0100" required><span class="err" data-err="phone" role="alert" hidden></span></label><label>Riding experience<select name="exp"><option>Under 2 years</option><option>2–⁠5 years</option><option>5–⁠10 years</option><option>10+ years</option></select></label></div>
+<label class="chk"><input type="checkbox" name="licence" required> I hold a valid motorcycle license or endorsement.</label><span class="err" data-err="licence" role="alert" hidden></span>
+<label class="chk"><input type="checkbox" name="terms" required> I accept the <a href="terms.html">test ride terms</a> and the <a href="privacy.html">privacy policy</a>.</label><span class="err" data-err="terms" role="alert" hidden></span></fieldset>
+<div class="trnav"><button type="button" class="pill pill-o" data-back>Back</button><button type="button" class="pill pill-k" data-next>Next</button><button type="submit" class="pill pill-y" data-submit hidden>Confirm booking</button></div></form>
+<aside class="trsum" data-summary aria-label="Booking summary"><h2>Your booking</h2><dl class="sumdl" data-sdl></dl></aside>
+<div class="done" data-done hidden tabindex="-1"><h2>Request received.</h2><p data-donetext></p><p class="ref">Reference <strong data-ref></strong></p><p class="acts"><a class="pill pill-k" href="index.html">Back to home</a><button class="pill pill-o" type="button" data-edit>Change details</button></p></div>
+<noscript><p class="note">Booking needs JavaScript. Call a showroom: Austin (512) 555-0142, Portland (503) 555-0178, Brooklyn (718) 555-0116.</p></noscript></section></main>
+<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="logo" href="index.html">Valdera<sup>®</sup></a><p>Motorcycles built in small batches, with showrooms in Austin, Portland and Brooklyn.</p></div>
+<nav aria-label="Models"><h4>Models</h4><ul><li><a href="corsa-r.html">Corsa R</a></li><li><a href="strada-s.html">Strada S</a></li><li><a href="volta-e.html">Volta E</a></li><li><a href="models.html">All models</a></li></ul></nav>
+<nav aria-label="Buy"><h4>Buy</h4><ul><li><a href="configure.html">Configure</a></li><li><a href="compare.html">Compare</a></li><li><a href="test-ride.html">Book a test ride</a></li></ul></nav>
+<nav aria-label="Call a showroom"><h4>Call a showroom</h4><ul><li><a href="tel:+15125550142">Austin (512) 555-0142</a></li><li><a href="tel:+15035550178">Portland (503) 555-0178</a></li><li><a href="tel:+17185550116">Brooklyn (718) 555-0116</a></li></ul></nav>
+<nav aria-label="Company"><h4>Company</h4><ul><li><a href="showrooms.html">Showrooms</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></nav>
+</div>
+<div class="foot-bar"><strong>Demo project. The company is fictional.</strong><span>© 2026 Valdera Motorcycles. Specifications and prices are examples.</span></div>
+</div></footer>
+<script src="assets/js/data.js?v=mxzv49k4"></script>
+<script src="assets/js/site.js?v=mxzv49k4"></script>
+<script src="assets/js/testride.js?v=mxzv49k4"></script>
+</body>
+</html>
